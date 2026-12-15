@@ -85,9 +85,6 @@ CREATE TABLE `usuarios` (
 -- Despejando dados para a tabela `usuarios`
 --
 
-INSERT INTO `usuarios` (`id`, `nome`, `email`, `senha`) VALUES
-(1, 'Nicoly Ferreira', 'nf676588@gmail.com', '$2y$10$ftsgY8EebdKB.ZGi8/Dl4u/PKwtHvanNJmgrjpExBXBF5qGEH.ZGq');
-
 --
 -- Índices para tabelas despejadas
 --
